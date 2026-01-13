@@ -1,0 +1,6 @@
+{
+  "object_detection": {
+    "prompt": "Describe the main objects present in the image."
+  }
+
+}

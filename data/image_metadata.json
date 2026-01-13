@@ -1,0 +1,10 @@
+[
+  {
+    "image_id": "IMG_001",
+    "image_path": "data/images/img_001.jpg"
+  },
+  {
+    "image_id": "IMG_002",
+    "image_path": "data/images/img_002.jpg"
+  }
+]
